@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="3dp"
+    android:paddingBottom="3dp">
+
+    <LinearLayout
+        android:id="@+id/row_notif_timers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/grp_notif_sot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_sot_icon"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:contentDescription="SOT"
+                android:src="@drawable/ic_notif_screen_on" />
+
+            <TextView
+                android:id="@+id/tv_sot_val"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:maxLines="1"
+                android:text="00:00:00"
+                android:textColor="#F4F4F5"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_timer_sep"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="6dp"
+            android:text="•"
+            android:textColor="#A1A1AA"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:id="@+id/grp_notif_off"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_off_icon"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:contentDescription="Screen Off"
+                android:src="@drawable/ic_notif_screen_off" />
+
+            <TextView
+                android:id="@+id/tv_off_val"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:maxLines="1"
+                android:text="00:00:00"
+                android:textColor="#F4F4F5"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_cyc_val"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:text=""
+        android:textColor="#D4D4D8"
+        android:textSize="11.5sp" />
+
+    <TextView
+        android:id="@+id/tv_sub_line"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:text="Battery 100% • Temp 25.0°C"
+        android:textColor="#A1A1AA"
+        android:textSize="11.5sp" />
+
+</LinearLayout>
