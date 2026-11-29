@@ -18,6 +18,17 @@
 
 ---
 
+## Screenshots
+
+| Screen-On Time & Battery Telemetry | Battery Care Advisor & Alerts Log |
+| :---: | :---: |
+| <img width="1272" height="2651" alt="Screen-On Time & Battery Telemetry" src="https://github.com/user-attachments/assets/b50d4e6e-eca1-47fc-b201-ef1ff531fb8e" /> | <img width="1272" height="2639" alt="Battery Care Advisor & Alerts Log" src="https://github.com/user-attachments/assets/fd45cd0a-54a7-4fb1-af84-211b03f7be7e" /> |
+
+| Charging Summary & Session History | Charging Speed & Charge Cycles |
+| :---: | :---: |
+| <img width="1271" height="2291" alt="Charging Summary & Session History" src="https://github.com/user-attachments/assets/09afbb32-87f8-411b-aa7a-15c11fad48d5" /> | <img width="1271" height="2646" alt="Charging Speed & Charge Cycles" src="https://github.com/user-attachments/assets/5ca44aa1-375e-4a32-ab3d-781ebbf0856c" /> |
+---
+
 ## Direct Installation (Android)
 
 1. Go to the **Releases** section of this repository and download **`SOTTracker-v3.38.apk`** from **Assets**.
@@ -39,3 +50,6 @@
 If **SOT Tracker** is useful in your daily setup, you can optionally support ongoing maintenance and new updates on Ko-fi:
 
 * **Ko-fi:** [https://ko-fi.com/ibnalhaythamlab](https://ko-fi.com/ibnalhaythamlab)
+
+
+
